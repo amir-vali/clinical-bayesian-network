@@ -1,0 +1,12 @@
+# Representative imports in the supplied scripts. Historical versions in the manuscript
+# may require a compatible environment; no installation or execution was attempted.
+numpy
+pandas
+pyAgrum==1.13.0
+scipy
+statsmodels
+matplotlib
+seaborn
+graphviz
+scikit-learn
+tqdm

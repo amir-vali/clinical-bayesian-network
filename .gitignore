@@ -1,0 +1,24 @@
+# Generated outputs, intermediate samples, local environments, caches.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.pytest_cache/
+CPBayes_DAG/
+CPBayes_instances/
+CPBayes_shapley_singles/
+CPBayes_shapley/
+samples/
+outputs/
+results/*
+!results/.gitkeep
+data/DAG_AIC*/
+data/DAG_BIC*/
+
+# Keep confidential research tables and supplied binary artifacts out of git
+# unless a reviewer explicitly decides otherwise.
+data/raw/
+data/processed/
+data/reference/
+bin/
